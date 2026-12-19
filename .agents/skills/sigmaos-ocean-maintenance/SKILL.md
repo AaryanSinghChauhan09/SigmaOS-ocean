@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ocean-maintenance
-description: Maintain SigmaOS-ocean (system): SigmaOS integration for Ocean theme: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-ocean (system): SigmaOS integration for Ocean theme: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-ocean Maintenance & Parity Skill
