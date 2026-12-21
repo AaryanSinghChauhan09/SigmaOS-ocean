@@ -4,7 +4,7 @@ SigmaOS integration for Ocean theme: package management, config deployment, and 
 
 ## Overview
 
-`SigmaOS-ocean` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-ocean` — SigmaOS integration for Ocean theme: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
