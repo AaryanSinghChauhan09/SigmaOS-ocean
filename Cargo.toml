@@ -3,7 +3,7 @@ name = "sigmaos-ocean"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-ocean"
+description = "SigmaOS integration for Ocean theme: package management, config deployment, and CLI helpers."
 [[bin]]
 name = "sigmaos-ocean"
 path = "src/main.rs"
